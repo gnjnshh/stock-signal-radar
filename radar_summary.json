@@ -1,9 +1,9 @@
 {
   "as_of": "2026-12-24",
-  "generated_at": "2026-12-25 23:33 IST",
-  "rulebook_id": "M3_veto_shield40_patched_v1.1",
-  "rulebook_sha16": "915c7c5252a9aefe",
-  "data_hash": "f2532e1bee64125c",
+  "generated_at": "2026-12-26 01:26 IST",
+  "rulebook_id": "M3_veto_shield40_PA4_v2.0",
+  "rulebook_sha16": "083b8dc2ae310c46",
+  "data_hash": "c363076c5bd10810",
   "n_stocks": 218,
   "n_liquid_fno": 206,
   "n_nifty50": 50,
@@ -53,24 +53,24 @@
     }
   ],
   "quadrant_counts": {
-    "PRIME": 8,
-    "DEFENSIVE": 44,
+    "PRIME": 7,
+    "DEFENSIVE": 45,
     "ELIGIBLE": 79,
     "VETO": 87
   },
   "fund_coverage_pct": 92.2,
   "top12_buys": [
     "UNIONBANK",
-    "PETRONET",
     "PNB",
-    "GAIL",
+    "PETRONET",
     "FEDERALBNK",
+    "GAIL",
     "VEDL",
-    "BANKINDIA",
-    "UJJIVANSFB",
     "COALINDIA",
-    "SBIN",
-    "LICHSGFIN",
-    "INDIANB"
+    "HINDALCO",
+    "BAJAJ-AUTO",
+    "NTPC",
+    "ADANIENSOL",
+    "OFSS"
   ]
 }
