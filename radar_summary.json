@@ -1,0 +1,28 @@
+{
+  "as_of": "2026-12-24",
+  "generated_at": "2026-12-25 20:09 IST",
+  "data_hash": "d794fb0672ccb51d",
+  "n_stocks": 100,
+  "macro": {
+    "vix_level": 12.7,
+    "vix_pct": 31,
+    "vix_date": "2026-12-24",
+    "breadth_pct": 58,
+    "disp_pct": 18
+  },
+  "counts": {
+    "quiet": 9,
+    "crowded": 28,
+    "fear": 40,
+    "vol_spike": 2,
+    "earnings": 8
+  },
+  "top5_calm": [
+    "HINDALCO",
+    "DATAPATTNS",
+    "POWERINDIA",
+    "ANGELONE",
+    "AXISBANK"
+  ],
+  "html_kb": 410.0
+}
