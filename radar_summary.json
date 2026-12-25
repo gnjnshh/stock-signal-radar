@@ -1,28 +1,76 @@
 {
   "as_of": "2026-12-24",
-  "generated_at": "2026-12-25 20:09 IST",
-  "data_hash": "d794fb0672ccb51d",
-  "n_stocks": 100,
+  "generated_at": "2026-12-25 23:33 IST",
+  "rulebook_id": "M3_veto_shield40_patched_v1.1",
+  "rulebook_sha16": "915c7c5252a9aefe",
+  "data_hash": "f2532e1bee64125c",
+  "n_stocks": 218,
+  "n_liquid_fno": 206,
+  "n_nifty50": 50,
   "macro": {
     "vix_level": 12.7,
-    "vix_pct": 31,
+    "vix_pct": 30,
     "vix_date": "2026-12-24",
     "breadth_pct": 58,
-    "disp_pct": 18
+    "disp_pct": 24
   },
-  "counts": {
-    "quiet": 9,
-    "crowded": 28,
-    "fear": 40,
-    "vol_spike": 2,
-    "earnings": 8
-  },
-  "top5_calm": [
-    "HINDALCO",
-    "DATAPATTNS",
-    "POWERINDIA",
-    "ANGELONE",
-    "AXISBANK"
+  "market_health": [
+    {
+      "id": "india_vix",
+      "title": "Market Fear (India VIX)",
+      "reading": "12.7",
+      "delta_5d": "-1.5 pts (5d)",
+      "pct_3y": 30,
+      "status": "Calm",
+      "sub": "Close as of 24 Dec 2026"
+    },
+    {
+      "id": "fo_med_bfly",
+      "title": "Tail Pricing (Median 25\u0394 Fly)",
+      "reading": "+0.68 vp",
+      "delta_5d": "-0.17 vp (5d)",
+      "pct_3y": 65,
+      "status": "Elevated",
+      "sub": "Far-wing vs. ATM option pricing across F&O"
+    },
+    {
+      "id": "price_breadth_div",
+      "title": "Price\u2013Breadth Divergence",
+      "reading": "+9 pts",
+      "delta_5d": "+17 pts (5d)",
+      "pct_3y": 62,
+      "status": "Elevated",
+      "sub": "NIFTY 50 above 50d avg: 58%"
+    },
+    {
+      "id": "n50_disp_rv20",
+      "title": "Stock Dispersion (RV20)",
+      "reading": "+10.3 vp",
+      "delta_5d": "+0.5 vp (5d)",
+      "pct_3y": 24,
+      "status": "Calm",
+      "sub": "Stock vs. index 20d realized vol spread"
+    }
   ],
-  "html_kb": 410.0
+  "quadrant_counts": {
+    "PRIME": 8,
+    "DEFENSIVE": 44,
+    "ELIGIBLE": 79,
+    "VETO": 87
+  },
+  "fund_coverage_pct": 92.2,
+  "top12_buys": [
+    "UNIONBANK",
+    "PETRONET",
+    "PNB",
+    "GAIL",
+    "FEDERALBNK",
+    "VEDL",
+    "BANKINDIA",
+    "UJJIVANSFB",
+    "COALINDIA",
+    "SBIN",
+    "LICHSGFIN",
+    "INDIANB"
+  ]
 }
