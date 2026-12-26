@@ -1,9 +1,30 @@
 {
   "as_of": "2026-12-24",
-  "generated_at": "2026-12-26 01:26 IST",
-  "rulebook_id": "M3_veto_shield40_PA4_v2.0",
-  "rulebook_sha16": "083b8dc2ae310c46",
-  "data_hash": "c363076c5bd10810",
+  "generated_at": "2026-12-26 10:43 IST",
+  "build_id": "2026-12-24-8ae86549",
+  "rulebook_id": "M3_veto_shield40_PA4_v2.0.1",
+  "rulebook_sha16": "e1c93c3072920611",
+  "data_hash": "8ae86549fc5c6a7d",
+  "provenance": {
+    "schema_version": "2.0.1",
+    "build_id": "2026-12-24-8ae86549",
+    "git_sha": "49e11df732b7ff4e00a3a6ef176f24987d22fee1",
+    "hf_dataset_sha": "bb9bdedde9fe474139467e1ebf8e7ab4c397a3c2",
+    "workflow_run_id": "51901309680",
+    "rulebook_id": "M3_veto_shield40_PA4_v2.0.1",
+    "rulebook_sha16": "e1c93c3072920611",
+    "engine_bundle_sha16": "9b78981852c6ee18",
+    "data_hash": "8ae86549fc5c6a7d",
+    "package_versions": {
+      "python": "3.12.16",
+      "pandas": "2.3.3",
+      "polars": "2.2.0",
+      "duckdb": "2.0.1",
+      "pyarrow": "27.0.0",
+      "numpy": "2.5.5",
+      "pandera": "0.37.1"
+    }
+  },
   "n_stocks": 218,
   "n_liquid_fno": 206,
   "n_nifty50": 50,
@@ -72,5 +93,23 @@
     "NTPC",
     "ADANIENSOL",
     "OFSS"
+  ],
+  "sector_capped_symbols": [
+    "BANKINDIA",
+    "SBIN",
+    "LICHSGFIN",
+    "UJJIVANSFB",
+    "INDIANB",
+    "ONGC",
+    "MOTILALOFS",
+    "AXISBANK",
+    "CUB",
+    "BANKBARODA",
+    "IOC",
+    "ICICIBANK",
+    "CANBK",
+    "ABCAPITAL",
+    "IDFCFIRSTB",
+    "KOTAKBANK"
   ]
 }
